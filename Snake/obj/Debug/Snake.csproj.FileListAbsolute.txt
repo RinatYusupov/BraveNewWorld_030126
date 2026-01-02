@@ -1,0 +1,9 @@
+C:\Users\KDFX Modes\source\repos\Snake\Snake\bin\Debug\Snake.exe.config
+C:\Users\KDFX Modes\source\repos\Snake\Snake\bin\Debug\Snake.exe
+C:\Users\KDFX Modes\source\repos\Snake\Snake\bin\Debug\Snake.pdb
+C:\Users\KDFX Modes\source\repos\Snake\Snake\obj\Debug\Snake.csproj.AssemblyReference.cache
+C:\Users\KDFX Modes\source\repos\Snake\Snake\obj\Debug\Snake.csproj.CoreCompileInputs.cache
+C:\Users\KDFX Modes\source\repos\Snake\Snake\obj\Debug\Snake.exe
+C:\Users\KDFX Modes\source\repos\Snake\Snake\obj\Debug\Snake.pdb
+C:\Users\KDFX Modes\source\repos\Snake\Snake\bin\Debug\Data\map.txt
+C:\Users\KDFX Modes\source\repos\Snake\Snake\obj\Debug\Snake.exe.config
